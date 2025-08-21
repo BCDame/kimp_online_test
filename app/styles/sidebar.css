@@ -1,0 +1,32 @@
+.sidebar {
+  display: flex;
+  position: fixed;
+  height: 100%;
+  width: 100%;
+}
+.sidebar-div{
+width: 20rem;
+  
+}
+.pinned-campigns-list{
+    font-size: 0.9rem;
+}
+
+.sidebarCard{
+    width: 100%;
+    margin: 10px 2px;
+    height: max-content;
+    padding: 10px 15px;
+    background-color: aliceblue;
+    border-radius: 5px;
+}
+
+.sidebarCard p{
+    font-size: 12px;
+}
+
+.signin-btn{
+    width: 100%;
+    background-color: #fff;
+    border-radius: 5px;
+}

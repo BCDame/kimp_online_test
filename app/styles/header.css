@@ -1,0 +1,32 @@
+.header {
+  width: 100%;
+  padding: 20px;
+  justify-content: space-between;
+  display: flex;
+  height: fit-content;
+  /* margin-left: 18rem; */
+}
+
+.header-title {
+  font-weight: 600;
+}
+.header-title-box {
+  width: fit-content;
+}
+.header-description {
+  font-weight: 400;
+  font-size: small;
+  color: gray;
+}
+.create-campign-button {
+  justify-content: end;
+  align-items: flex-end;
+}
+
+.create-button {
+  background-color: #6f2cff;
+  padding: 10px;
+  border-radius: 10px;
+  color: #ffffff;
+  /* font-size: 0.7rem; */
+}

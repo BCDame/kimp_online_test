@@ -1,0 +1,22 @@
+
+
+.card{
+    border: 1px solid #D3D3D3;
+     width: fit-content;
+    height: auto;
+    border-radius: 10px;
+}
+
+.icon-box{
+    border: 1px solid #D3D3D3;
+    width: fit-content;
+    border-radius: 10px;
+    box-shadow: 1px 1px #D3D3D3;
+    background-color: #f9fafa;
+    /* opacity: 0.5; */
+}
+
+.widget-percentage{
+    background-color: rgb(150, 222, 150);
+    color: green;
+}
